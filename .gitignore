@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/*
+!data/.gitkeep
+figures/*.png
+!figures/.gitkeep
+!figures/summary.png
